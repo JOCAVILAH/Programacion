@@ -1,0 +1,32 @@
+body{
+    background-color: bisque;
+}
+#div1{
+    text-align: center;
+    border: 50px;
+    background-color:rgb(104, 141, 184)
+    
+
+}
+.elegant{
+    text-align: center;
+    border: 50px;
+    background-color:rgb(104, 103, 107)
+   
+}
+#myButton{
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(233, 115, 19);
+    font-size: 75%;
+    color: rgb(252, 252, 252);
+}
+#myButton2{
+    align-content: center;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(19, 233, 55);
+    font-size: 75%;
+    color: rgb(5, 5, 5);
+}
